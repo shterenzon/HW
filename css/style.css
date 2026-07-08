@@ -1,5 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 
+.main {
+    position: relative;
+}
 
 body {
     margin: 0;
@@ -22,3 +25,46 @@ h1 {
     text-align: center;
 }
 
+.main ul {
+    position: relative;
+    list-style: none;
+    padding: 0;
+    margin: 40px;
+}
+
+.main li {
+    position: absolute;
+    width: 50%;
+}
+
+.main li:first-child {
+    top: 0;
+    left: 0;
+}
+
+.main li:nth-child(2) {
+    top: 0;
+    right: 0;
+}
+
+/* 2 строка */
+.main li:nth-child(3) {
+    top: 200px;
+    left: 0;
+}
+
+.main li:nth-child(4) {
+    top: 200px;
+    right: 0;
+}
+
+/* 3 строка */
+.main li:nth-child(5) {
+    top: 400px;
+    left: 0;
+}
+
+.main li:nth-child(6) {
+    top: 400px;
+    right: 0;
+}
