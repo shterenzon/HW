@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+}
+
+img {
+    display: block;
+    width: 20%;
+    height: auto;
+    margin: 100px auto;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+input{
+    width: 25%;
+}
